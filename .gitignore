@@ -8,5 +8,8 @@ dist/
 *_stencil.png
 *_stencil.jpg
 *_stencil.jpeg
+*_stencil_test.png
+*_stencil_test.jpg
+*_stencil_test.jpeg
 
 *.exe
