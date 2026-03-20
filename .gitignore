@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+
+build/
+dist/
+
+*_stencil.png
+*_stencil.jpg
+*_stencil.jpeg
+
+*.exe

@@ -1,0 +1,13 @@
+PROMPT:
+Transform the input image into a clean 2-color graphic (exactly two flat colors only, no gradients or extra tones), while preserving the original regions and structure of the drawing.
+
+Requirements:
+- Keep the same recognizable shapes and region boundaries from the source image (face, glasses, mouth/teeth, body contours, etc.).
+- Fill each region with one of only two solid colors.
+- No antialiasing, no blur, no gradients, no shadows, no texture.
+- Use bold, smooth, vector-style outlines and high contrast.
+- Preserve region separation: do not merge distinct parts that are separate in the original.
+- Simple plain background using one of the two colors.
+
+Output style target:
+A flat, cartoon-like 2-color result similar to a stencil/comic icon, with regions retained and clearly readable.
